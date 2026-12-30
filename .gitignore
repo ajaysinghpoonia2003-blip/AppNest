@@ -1,8 +1,15 @@
-# Build outputs & portable binaries (distributed via GitHub Releases)
+# Build outputs, MSIX packages & portable binaries (distributed via GitHub Releases / Store)
 Source/build/
 *.exe
 *.ico
 *.lnk
 *.tmp
 *.bak
+*.msix
+*.msixbundle
+*.msixupload
+*.appx
+*.appxsym
+*.pfx
+*.cer
 probe-result.txt
