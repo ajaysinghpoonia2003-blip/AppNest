@@ -1,0 +1,8 @@
+# Build outputs & portable binaries (distributed via GitHub Releases)
+Source/build/
+*.exe
+*.ico
+*.lnk
+*.tmp
+*.bak
+probe-result.txt
