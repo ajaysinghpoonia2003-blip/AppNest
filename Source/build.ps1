@@ -145,9 +145,6 @@ if ($Msix) {
     & $tools.MakeAppx pack /d $staging /p $msixPath /o
     if ($LASTEXITCODE -ne 0) { throw 'MakeAppx pack failed.' }
     Write-Host "Built Store-ready unsigned MSIX: $msixPath"
-    if ($pub -eq 'CN=AppNest Dev') {
-        Write-Host 'Note: Identity Publisher is still CN=AppNest Dev; set your Partner Center IdentityName/Publisher/PublisherDisplayName before uploading to Microsoft Partner Center.'
-    }
 
     if ($TestSign) {
         $testMsixPath = Join-Path $out "AppNest-$ver-x64-test.msix"

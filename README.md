@@ -66,11 +66,11 @@ The layout is stored in %LOCALAPPDATA%\AppNest\folders.json with a backup. To st
 
 The repository and portable ZIP include the C# and WPF source. From the `Source` directory in PowerShell, run `.\build.ps1` to compile `build\AppNest.exe`. The script uses the .NET Framework 4.8 compiler and requires no NuGet packages. Run `.\build.ps1 -Test` in an interactive Windows session to launch the checks using temporary layouts and a small test program. Keep the test panel in focus during the UI checks.
 
-To build an MSIX package for Microsoft Store submission from `Source`:
+To build an MSIX package for Microsoft Store (`AppNest Desktop`) from `Source`:
 
 ```powershell
-.\build.ps1 -Msix -IdentityName "<PartnerCenter.IdentityName>" -Publisher "CN=<PartnerCenter-GUID>" -PublisherDisplayName "<Your Publisher Name>"
+.\build.ps1 -Msix
 ```
 
-This generates Store logo assets, builds `resources.pri`, and creates an unsigned Store-ready `build\AppNest-<version>-x64.msix` package (Microsoft Partner Center signs the package automatically during Store certification). Local privacy details for Store submissions live in [PRIVACY.md](PRIVACY.md).
+This generates Store logo assets, builds `resources.pri`, and creates an unsigned Store-ready `build\AppNest-<version>-x64.msix` package bound to the Partner Center identity in `Source\Store\Package.appxmanifest` (Microsoft Partner Center signs the package automatically during Store certification). Local privacy details live in [PRIVACY.md](PRIVACY.md).
 
